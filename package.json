@@ -13,5 +13,8 @@
   },
   "dependencies": {
     "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "cf": "^1.2.0"
   }
 }
